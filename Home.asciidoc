@@ -1,0 +1,55 @@
+= Project Wiki: CeloGiftCard
+
+Welcome to the CeloGiftCard project wiki! Here you will find comprehensive information about our project, including its goals, implementation details, smart contract deployment process on Celo or Alfajores, MiniPay integration, and more.
+
+== Project Overview
+
+CeloGiftCard aims to revolutionise the way digital gift cards are bought, sold, and redeemed using cryptocurrency. Our platform provides users with a seamless experience to purchase, send, and redeem gift cards from various retailers and services, all powered by the innovative technologies of https://blog.celo.org/opera-launches-minipay-the-worlds-lightest-payments-wallet-to-onboard-its-millions-of-mobile-df80469ab2b9[Celo and Opera's MiniPay] .
+
+== Setup and Requirements
+
+Before diving into the project, ensure you have the following:
+
+1. https://metamask.io/download/[MetaMask] installed and connected to your browser.
+2. Signed up at https://lemonade.social[Lemonade Social] and connected your MetaMask wallet.
+3. Funded your Testnet account using https://faucet.celo.org/alfajores[Celo Faucet].
+4. Connected your MetaMask wallet to https://chainlist.org/chain/44787[Celo Alfajores Testnet].
+5. Installed https://docs.celo.org/developer/build-on-minipay/overview[MiniPay] and connected your wallet to https://mech.autonolas.network[Olas Mech].
+
+== Project Ideas
+
+We brainstormed several project ideas, and ultimately chose the Gift Cards project due to its feasibility and potential impact. Here is a brief overview of the project:
+
+*Gift Cards:*
+- *Merchant:* Register for service, scan gift card, verify gift card.
+- *User:* View gift cards, purchase gift card, redeem gift card, send gift card.
+
+== Wireframe
+
+We created wireframes to visualise the user interface and flow of the CeloGiftCard platform. Here are three wireframe ideas:
+
+1. *https://cloud.justinmind.com/usernote/prototype/047a13bd7219cf4e2cf4ca5d74aa8b828312e9b9301826a7d9da02ff5d8575be[JustInMind]:* Featuring a clear navigation bar, gift card listings, and intuitive purchase and redemption flows.
+2. *Homepage:* Prominent search bar, categorised gift card listings, and streamlined purchase and redemption processes.
+3. *Homepage:* Carousel of featured gift cards, card-style layout for listings, and simplified checkout and redemption flows.
+
+== Smart Contract Deployment
+
+To fulfill the project requirements, we researched the smart contract deployment process on Celo or Alfajores. We wrote and deployed a smart contract that manages the gift card transactions securely and efficiently. The contract ensures transparency and trust in the platform's operations.
+
+== MiniPay Integration
+
+As Opera recently launched MiniPay, we integrated it into CeloGiftCard to facilitate seamless cryptocurrency transactions. Users can now purchase gift cards using MiniPay, adding convenience and accessibility to the platform.
+
+== Demo Video
+
+We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully.
+
+== GitHub Repository
+
+Our GitHub repository contains all relevant code, documentation, and resources for the CeloGiftCard project. It includes the smart contract code, MiniPay integration code, wireframes, and demo video.
+
+== Conclusion
+
+CeloGiftCard is a promising project that leverages the power of cryptocurrency and innovative technologies to transform the gift card industry. With its user-friendly interface, secure transactions, and seamless MiniPay integration, CeloGiftCard is poised to revolutionise how people buy, send, and redeem digital gift cards. Join us in shaping the future of gifting with CeloGiftCard!
+
+For more information, visit our GitHub repository [here](https://github.com/MrPeterManda/CeloGiftCard).
