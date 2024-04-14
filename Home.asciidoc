@@ -16,6 +16,10 @@ Before diving into the project, ensure you have the following:
 4. Connected your MetaMask wallet to https://chainlist.org/chain/44787[Celo Alfajores Testnet].
 5. Installed https://docs.celo.org/developer/build-on-minipay/overview[MiniPay] and connected your wallet to https://mech.autonolas.network[Olas Mech].
 
+== Planning and Research
+
+To help you understand our approach of bringing the CeloGiftCard to fruition please go through this https://docs.google.com/document/d/1khgv7wNbBUkFeO5KbF7w2W8ARQeY6y8OD-iNx5Qyr_0/edit?usp=sharing[google doc]
+
 == Project Ideas
 
 We brainstormed several project ideas, and ultimately chose the Gift Cards project due to its feasibility and potential impact. Here is a brief overview of the project:
