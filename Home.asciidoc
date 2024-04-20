@@ -26,6 +26,7 @@ We brainstormed several project ideas, and ultimately chose the Gift Cards proje
 
 *Gift Cards:*
 - *Merchant:* Register for service, scan gift card, verify gift card.
+
 - *User:* View gift cards, purchase gift card, redeem gift card, send gift card.
 
 == Wireframe
