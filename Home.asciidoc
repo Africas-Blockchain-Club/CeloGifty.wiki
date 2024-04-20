@@ -25,6 +25,7 @@ To help you understand our approach of bringing the CeloGiftCard to fruition ple
 We brainstormed several project ideas, and ultimately chose the Gift Cards project due to its feasibility and potential impact. Here is a brief overview of the project:
 
 *Gift Cards:*
+
 - *Merchant:* Register for service, scan gift card, verify gift card.
 
 - *User:* View gift cards, purchase gift card, redeem gift card, send gift card.
