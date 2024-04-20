@@ -30,15 +30,13 @@ We brainstormed several project ideas, and ultimately chose the Gift Cards proje
 
 == Wireframe
 
-We created wireframes to visualise the user interface and flow of the CeloGiftCard platform. Here are three wireframe ideas:
+We brainstormed 3 wireframes to visualise the user interface and flow of the CeloGiftCard platform. We decided to go with the following simple idea which can be improved with time:
 
-1. *https://cloud.justinmind.com/usernote/prototype/047a13bd7219cf4e2cf4ca5d74aa8b828312e9b9301826a7d9da02ff5d8575be[JustInMind]:* Featuring a clear navigation bar, gift card listings, and intuitive purchase and redemption flows.
-2. *Homepage:* Prominent search bar, categorised gift card listings, and streamlined purchase and redemption processes.
-3. *Homepage:* Carousel of featured gift cards, card-style layout for listings, and simplified checkout and redemption flows.
+*https://cloud.justinmind.com/usernote/prototype/047a13bd7219cf4e2cf4ca5d74aa8b828312e9b9301826a7d9da02ff5d8575be[JustInMind]:* Featuring a clear navigation bar, gift card listings, and intuitive purchase and redemption flows.
 
 == Smart Contract Deployment
 
-To fulfill the project requirements, we researched the smart contract deployment process on Celo or Alfajores. We wrote and deployed a smart contract that manages the gift card transactions securely and efficiently. The contract ensures transparency and trust in the platform's operations.
+To fulfil the project requirements, we researched the smart contract deployment process on Celo or Alfajores. We wrote and deployed a smart contract that manages the gift card transactions securely and efficiently. The contract ensures transparency and trust in the platform's operations.
 
 == MiniPay Integration
 
@@ -46,11 +44,11 @@ As Opera recently launched MiniPay, we integrated it into CeloGiftCard to facili
 
 == Demo Video
 
-We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully.
+We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully. https://youtu.be/EmiQX8iufsU?si=-Z__ZG84c8Xksa_X[CeloGiftCard Demo Video].
 
 == GitHub Repository
 
-Our GitHub repository contains all relevant code, documentation, and resources for the CeloGiftCard project. It includes the smart contract code, MiniPay integration code, wireframes, and demo video.
+Our GitHub repository contains all relevant code, documentation, and resources for the CeloGiftCard project. It includes the smart contract code, MiniPay integration code, wireframe, and demo video.
 
 == Conclusion
 
