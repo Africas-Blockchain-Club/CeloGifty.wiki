@@ -38,7 +38,7 @@ We brainstormed 3 wireframes to visualise the user interface and flow of the Cel
 
 == Smart Contract Deployment
 
-To fulfil the project requirements, we researched the smart contract deployment process on Celo or Alfajores. We wrote and deployed a smart contract that manages the gift card transactions securely and efficiently. The contract ensures transparency and trust in the platform's operations.
+To fulfil the project requirements, we researched the smart contract deployment process on Celo or Alfajores. We wrote and deployed a smart contract that manages the gift card transactions securely and efficiently. The contract ensures transparency and trust in the platform's operations. https://alfajores.celoscan.io/address/0x323D5128A3BC9Ce0472cDC750De03438d508347F[CeloGiftCard_SmartContract]
 
 == MiniPay Integration
 
