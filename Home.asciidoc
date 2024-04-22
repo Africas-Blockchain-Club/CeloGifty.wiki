@@ -30,6 +30,8 @@ We brainstormed several project ideas, and ultimately chose the Gift Cards proje
 
 - *User:* View gift cards, purchase gift card, redeem gift card, send gift card.
 
+- https://www.canva.com/design/DAGC__1KY7I/QPiQ9Tdtt9T2-2kXWH2LYQ/edit[Presentation Slides]
+
 == Wireframe
 
 We brainstormed 3 wireframes to visualise the user interface and flow of the CeloGiftCard platform. We decided to go with the following simple idea which can be improved with time:
