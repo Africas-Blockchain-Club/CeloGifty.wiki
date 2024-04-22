@@ -47,9 +47,13 @@ We used Vercel to build and deploy our Dapp http://celo-gift-card-react-app.verc
 
 As Opera recently launched MiniPay, we integrated it into CeloGiftCard to facilitate seamless cryptocurrency transactions. Users can now purchase gift cards using MiniPay, adding convenience and accessibility to the platform.
 
-== Demo Video
+== Demo Videos
 
-We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully. https://youtu.be/eC57-WaAeas[CeloGiftCard Demo Video].
+We recorded demo videos showcasing the working prototype of CeloGiftCard from the first version to the currently deployed one. In the videos, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully. 
+
+https://youtu.be/eC57-WaAeas[CeloGiftCard v0.0 Demo Video].
+
+https://youtu.be/J11hi7SDbCE[CeloGiftCard v0.1 Demo Video].
 
 == GitHub Repository
 
