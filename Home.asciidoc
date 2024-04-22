@@ -49,7 +49,7 @@ As Opera recently launched MiniPay, we integrated it into CeloGiftCard to facili
 
 == Demo Video
 
-We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully. https://youtu.be/EmiQX8iufsU?si=-Z__ZG84c8Xksa_X[CeloGiftCard Demo Video].
+We recorded a demo video showcasing the working prototype of CeloGiftCard. In the video, we demonstrated the platform's features, including browsing gift card listings, purchasing gift cards, and redeeming them successfully. https://youtu.be/eC57-WaAeas[CeloGiftCard Demo Video].
 
 == GitHub Repository
 
