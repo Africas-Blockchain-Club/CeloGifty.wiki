@@ -30,7 +30,7 @@ We brainstormed several project ideas, and ultimately chose the Gift Cards proje
 
 - *User:* View gift cards, purchase gift card, redeem gift card, send gift card.
 
-- https://www.canva.com/design/DAGC__1KY7I/QPiQ9Tdtt9T2-2kXWH2LYQ/edit[Presentation Slides]
+- https://www.canva.com/design/DAGGtsGFCDI/6e9NLjLHu3VJyJKwfE1JIw/view?utm_content=DAGGtsGFCDI&utm_campaign=share_your_design&utm_medium=link&utm_source=shareyourdesignpanel[Presentation Slides]
 
 == Wireframe
 
